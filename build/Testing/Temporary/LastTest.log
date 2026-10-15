@@ -1,0 +1,19 @@
+Start testing: Oct 14 21:46 Hora oficial do Brasil
+----------------------------------------------------------
+1/1 Testing: planet_self_test
+1/1 Test: planet_self_test
+Command: "C:/Users/Fuyu/OneDrive/Documentos/simulador-tectonico/build/tectonic_planet.exe" "--self-test"
+Directory: C:/Users/Fuyu/OneDrive/Documentos/simulador-tectonico/build
+"planet_self_test" start time: Oct 14 21:46 Hora oficial do Brasil
+Output:
+----------------------------------------------------------
+Self-test passed: deterministic generation and simulation stepping.
+<end of output>
+Test time =   0.21 sec
+----------------------------------------------------------
+Test Passed.
+"planet_self_test" end time: Oct 14 21:46 Hora oficial do Brasil
+"planet_self_test" time elapsed: 00:00:00
+----------------------------------------------------------
+
+End testing: Oct 14 21:46 Hora oficial do Brasil
